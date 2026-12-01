@@ -25,7 +25,7 @@ export default function ConocenosPage() {
     <main className="conocenos-page">
       <section className="conocenos-hero" aria-labelledby="conocenos-title">
         <div className="conocenos-hero-copy">
-          <h1 id="conocenos-title">Nuestro misión es<br />llegar a ser la distribuidora<br />#1 del país</h1>
+          <h1 id="conocenos-title">Nuestra misión es<br />llegar a ser la distribuidora<br />#1 del país</h1>
           <a className="conocenos-button" href="#historia">CONÓCENOS</a>
         </div>
       </section>
